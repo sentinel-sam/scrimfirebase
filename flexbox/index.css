@@ -1,0 +1,19 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    background-color: #000;
+}
+
+/*parent element*/
+.beatles {
+    display: flex;
+    max-width: 440px;
+    margin: 30px auto;
+    flex-wrap: wrap;
+    gap: 20px 10px;
+}
+
+.beatle {
+    margin: 3px;
+    border: 2px solid white;
+}
